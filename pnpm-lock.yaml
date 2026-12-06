@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       advanced-poe-filter-parser:
-        specifier: 0.9.12
-        version: 0.9.12
+        specifier: 1.0.1
+        version: 1.0.1
       color:
         specifier: 5.0.3
         version: 5.0.3
@@ -301,8 +301,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  advanced-poe-filter-parser@0.9.12:
-    resolution: {integrity: sha512-zwAqh5EAlXMEbOYR6jcftcbUSK/r78Tcyzpx/GTbeEUQTlh780uav7+ftuARKopXRcdV0W+Cxfa6px4dO/4x+A==}
+  advanced-poe-filter-parser@1.0.1:
+    resolution: {integrity: sha512-z6z8oydCAegl/AoUmYEeEPfsUNm3DbQXqdG2F0l2Xadl/XAjqbaXrjc2Obuynhauasz7olpyXsZWVrTDoSuPPA==}
 
   agent-base@7.1.4:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
@@ -1576,7 +1576,7 @@ snapshots:
 
   acorn@8.19.0: {}
 
-  advanced-poe-filter-parser@0.9.12: {}
+  advanced-poe-filter-parser@1.0.1: {}
 
   agent-base@7.1.4: {}
 

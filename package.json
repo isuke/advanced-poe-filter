@@ -19,7 +19,7 @@
     "src"
   ],
   "dependencies": {
-    "advanced-poe-filter-parser": "0.9.12",
+    "advanced-poe-filter-parser": "1.0.1",
     "color": "5.0.3",
     "core-js": "3.51.0"
   },
