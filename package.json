@@ -24,11 +24,13 @@
     "core-js": "3.51.0"
   },
   "devDependencies": {
+    "@eslint/js": "10.0.1",
     "ava": "5.3.1",
-    "eslint": "8.57.1",
+    "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
     "esm": "3.2.25",
     "flow-bin": "0.280.0",
+    "globals": "17.15.0",
     "outdent": "0.8.0",
     "prettier": "3.10.2",
     "sinon": "22.1.0",
