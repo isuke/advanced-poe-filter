@@ -60,5 +60,5 @@ const result = compile(advancedScriptText)
 ## deploy
 
 ```sh
-$ npm run deploy
+$ pnpm run deploy
 ```
