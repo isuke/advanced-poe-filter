@@ -25,10 +25,9 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "ava": "5.3.1",
+    "ava": "8.6.0",
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
-    "esm": "3.2.25",
     "flow-bin": "0.280.0",
     "globals": "17.15.0",
     "outdent": "0.8.0",
