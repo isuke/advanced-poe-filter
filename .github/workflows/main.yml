@@ -8,28 +8,25 @@ jobs:
     strategy:
       matrix:
         node-version: ["22", "24", "26"]
+    env:
+      MISE_NODE_VERSION: ${{ matrix.node-version }}
     steps:
       - uses: actions/checkout@v4
       - uses: jdx/mise-action@v2
-        with:
-          mise_toml: |
-            [tools]
-            node = "${{ matrix.node-version }}"
-            pnpm = "12.27.0"
       - run: pnpm install --frozen-lockfile
-      - run: pnpm run build
-      - run: pnpm run test
+      - run: mise run build
+      - run: mise run test
   flow:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: jdx/mise-action@v2
       - run: pnpm install --frozen-lockfile
-      - run: pnpm run flow
+      - run: mise run flow
   lint:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: jdx/mise-action@v2
       - run: pnpm install --frozen-lockfile
-      - run: pnpm run lint
+      - run: mise run lint

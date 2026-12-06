@@ -18,15 +18,6 @@
     "lib",
     "src"
   ],
-  "scripts": {
-    "lint": "eslint ./*.js src/**/*.js test/**/*.js",
-    "lint:fix": "eslint --fix ./*.js src/**/*.js test/**/*.js",
-    "prettier": "prettier --write --log-level=warn '**/*.js'",
-    "flow": "flow check",
-    "test": "ava --verbose",
-    "build": "webpack --mode=production --progress",
-    "deploy": "pnpm run build && pnpm publish"
-  },
   "dependencies": {
     "advanced-poe-filter-parser": "0.9.12",
     "color": "4.2.3",

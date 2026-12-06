@@ -60,5 +60,5 @@ const result = compile(advancedScriptText)
 ## deploy
 
 ```sh
-$ pnpm run deploy
+$ mise run deploy
 ```

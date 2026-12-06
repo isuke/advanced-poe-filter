@@ -1,3 +1,35 @@
 [tools]
 node = "26.14.0"
 pnpm = "12.27.0"
+
+[env]
+_.path = ["./node_modules/.bin"]
+
+[tasks.lint]
+description = "Run ESLint"
+run = "eslint ./*.js src/**/*.js test/**/*.js"
+
+[tasks."lint:fix"]
+description = "Run ESLint with auto fix"
+run = "eslint --fix ./*.js src/**/*.js test/**/*.js"
+
+[tasks.prettier]
+description = "Format files with Prettier"
+run = "prettier --write --log-level=warn '**/*.js'"
+
+[tasks.flow]
+description = "Run Flow type check"
+run = "flow check"
+
+[tasks.test]
+description = "Run tests"
+run = "ava --verbose"
+
+[tasks.build]
+description = "Build the library"
+run = "webpack --mode=production --progress"
+
+[tasks.deploy]
+description = "Build and publish to npm"
+depends = ["build"]
+run = "pnpm publish"
