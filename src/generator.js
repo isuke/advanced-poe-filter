@@ -209,8 +209,15 @@ export default class {
 
   _generateCondition(conditionVal, conditionKey) {
     switch (conditionKey) {
-      // Boolean
+      // Boolean or Array
       case "TransfiguredGem":
+        if (typeof conditionVal === "boolean") {
+          return `    ${conditionKey} ${toUpperFirstChar(conditionVal)}\n`
+        } else {
+          return `    ${conditionKey} ${conditionVal.ope} ${conditionVal.vals.map((v) => `"${v}"`).join(" ")}\n`
+        }
+
+      // Boolean
       case "Corrupted":
       case "Mirrored":
       case "Identified":

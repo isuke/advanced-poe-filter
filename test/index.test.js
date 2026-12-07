@@ -232,6 +232,40 @@ Show
   t.deepEqual(result, expected)
 })
 
+test("compile : single section with TransfiguredGem names", (t) => {
+  const advancedScriptText = outdent`
+Show "Transfigured Gems"
+    TransfiguredGem == "Foo" "Bar"
+
+    SetBorderColor 250 251 252
+
+   `
+
+  const expected = {
+    "No Name": outdent`
+################################################################################
+#                                                                              #
+# Created By Advanced PoE Filter (Ver: 1.0.0)                                  #
+#                                                                              #
+################################################################################
+
+################################################################################
+# Transfigured Gems                                                            #
+################################################################################
+Show
+    TransfiguredGem == "Foo" "Bar"
+    SetFontSize 32
+    SetBorderColor 250 251 252 255
+
+
+    `,
+  }
+
+  const result = compile(advancedScriptText)
+
+  t.deepEqual(result, expected)
+})
+
 test("compile : single section with variables", (t) => {
   const advancedScriptText = outdent`
 Show "Flasks"
