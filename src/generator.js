@@ -71,6 +71,23 @@ export default class {
       "ArchnemesisMod",
 
       "HasCruciblePassiveTree",
+
+      "AlternateQuality",
+      "AlwaysShow",
+      "ElderItem",
+      "Exceptional",
+      "Fated",
+      "Foulborn",
+      "HasVaalUniqueMod",
+      "Imbued",
+      "IsVaalUnique",
+      "MemoryStrands",
+      "MirageMap",
+      "ShaperItem",
+      "TwiceCorrupted",
+      "UnidentifiedItemTier",
+      "Vestigial",
+      "ZanaMemory",
     ])
   }
 
@@ -208,6 +225,20 @@ export default class {
       case "Replica":
       case "HasImplicitMod":
       case "HasCruciblePassiveTree":
+      case "AlternateQuality":
+      case "AlwaysShow":
+      case "ElderItem":
+      case "Exceptional":
+      case "Fated":
+      case "Foulborn":
+      case "HasVaalUniqueMod":
+      case "Imbued":
+      case "IsVaalUnique":
+      case "MirageMap":
+      case "ShaperItem":
+      case "TwiceCorrupted":
+      case "Vestigial":
+      case "ZanaMemory":
         return `    ${conditionKey} ${toUpperFirstChar(conditionVal)}\n`
 
       // Socket Type
@@ -238,6 +269,8 @@ export default class {
       case "Width":
       case "CorruptedMods":
       case "EnchantmentPassiveNum":
+      case "MemoryStrands":
+      case "UnidentifiedItemTier":
         return `    ${conditionKey} ${conditionVal.ope} ${conditionVal.val}\n`
 
       // Array

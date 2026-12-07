@@ -108,6 +108,22 @@ Show "All Conditions and Actions"
     Replica        True
     ArchnemesisMod "Toxic"
     HasCruciblePassiveTree True
+    AlternateQuality True
+    AlwaysShow False
+    ElderItem True
+    Exceptional True
+    Fated True
+    Foulborn True
+    HasVaalUniqueMod True
+    Imbued True
+    IsVaalUnique True
+    MemoryStrands >= 3
+    MirageMap True
+    ShaperItem True
+    TwiceCorrupted True
+    UnidentifiedItemTier > 2
+    Vestigial True
+    ZanaMemory True
 
     # This is Comment
     SetBorderColor           100 101 102
@@ -181,6 +197,22 @@ Show
     Replica True
     ArchnemesisMod = "Toxic"
     HasCruciblePassiveTree True
+    AlternateQuality True
+    AlwaysShow False
+    ElderItem True
+    Exceptional True
+    Fated True
+    Foulborn True
+    HasVaalUniqueMod True
+    Imbued True
+    IsVaalUnique True
+    MemoryStrands >= 3
+    MirageMap True
+    ShaperItem True
+    TwiceCorrupted True
+    UnidentifiedItemTier > 2
+    Vestigial True
+    ZanaMemory True
     SetFontSize 30
     SetTextColor 103 104 105 255
     SetBackgroundColor 106 107 108 255
