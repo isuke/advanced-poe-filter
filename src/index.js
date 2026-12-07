@@ -6,7 +6,7 @@ import Generator from "../src/generator.js"
 
 import { assignImmutable, forIn, mapVals } from "../src/utils.js"
 
-const version = "1.0.0"
+const version = "1.0.1"
 
 const getObject = (advancedScriptText, variables = {}, properties = {}, _filterInfo = {}, originalOptions = undefined) => {
   const options = assignImmutable(_defaultOptions, originalOptions)
