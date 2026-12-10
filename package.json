@@ -10,6 +10,14 @@
   "main": "lib/advanced-poe-filter.cjs",
   "module": "lib/advanced-poe-filter.mjs",
   "types": "lib/advanced-poe-filter.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/advanced-poe-filter.d.ts",
+      "import": "./lib/advanced-poe-filter.mjs",
+      "require": "./lib/advanced-poe-filter.cjs"
+    },
+    "./package.json": "./package.json"
+  },
   "author": "isuke <isuke770@gmail.com>",
   "license": "MIT",
   "private": false,
