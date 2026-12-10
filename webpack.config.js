@@ -8,5 +8,6 @@ export default {
     path: path.resolve(`${__dirname}/lib/`),
     filename: "advanced-poe-filter.cjs",
     libraryTarget: "umd",
+    globalObject: "globalThis",
   },
 }
